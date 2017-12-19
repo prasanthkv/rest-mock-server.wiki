@@ -1,5 +1,6 @@
 ### Features
 * Persistent counter 
+* Deduping logic
 * API Versioning
 * Timeout
 * Proxy with 
