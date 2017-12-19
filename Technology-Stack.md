@@ -1,22 +1,30 @@
 ### Languages
-* [Scala](https://www.scala-lang.org)
 * Java
+* [Scala](https://www.scala-lang.org)
 
 ### Framework
 * [Spring Boot](https://spring.io/guides/gs/spring-boot)
 
-### Library  
+### Libraries  
 * [Akka](https://github.com/akka/akka)
-* [freemarker](https://freemarker.apache.org/)
-* [hystrix](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
+* [Freemarker](https://github.com/apache/incubator-freemarker)
+* [Hystrix](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
+* [Guava-Cache](https://github.com/google/guava/wiki/CachesExplained)
+* [Apache commons](https://commons.apache.org)
 
 ### Database
 * [hsqldb](http://hsqldb.org)
-* mysql
-* postgress
-* mongodb
-* elastic search
+* [Redis](https://redis.io)
+* MySQL
+* Postgress
+* MongoDB
+* Elastic Search
 
 ### Frontend
 * Bootstrap
 * Angular JS
+
+### Testing 
+* Junit 5
+* Mockito
+* Powermock
