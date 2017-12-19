@@ -1,5 +1,5 @@
 ### Languages
-* (Scala)[https://www.scala-lang.org/]
+* [Scala](https://www.scala-lang.org)
 * Java
 
 ### Framework
