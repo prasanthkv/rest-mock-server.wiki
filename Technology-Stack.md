@@ -1,18 +1,20 @@
 ### Languages
-* Scala
+* (Scala)[https://www.scala-lang.org/]
 * Java
 
 ### Framework
-* Spring Boot
+* [Spring Boot](https://spring.io/guides/gs/spring-boot)
 
 ### Library  
-* Akka
-* free marker 
+* [Akka](https://github.com/akka/akka)
+* [freemarker](https://freemarker.apache.org/)
+* [hystrix](https://github.com/Netflix/Hystrix/wiki/How-it-Works)
 
 ### Database
-* hsqldb
+* [hsqldb](http://hsqldb.org)
 * mysql
 * postgress
+* mongodb
 * elastic search
 
 ### Frontend
