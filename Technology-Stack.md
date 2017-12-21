@@ -31,3 +31,9 @@
 
 ### Container 
 * [Docker](https://spring.io/guides/gs/spring-boot-docker/)
+
+### Could 
+* [EC2](https://aws.amazon.com/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/)
+* [heroku](https://devcenter.heroku.com/articles/git)
+* [bluemix](https://console.bluemix.net/docs/services/ContinuousDelivery/deploy_button.html#deploy-button)
+* [Oracle](http://www.oracle.com/webfolder/technetwork/tutorials/obe/cloud/container_cloud/deploying_an_app_from_occs/occs-deploy-an-app-obe.html)
